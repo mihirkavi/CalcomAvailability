@@ -20,7 +20,7 @@
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-242424?style=flat-square"></a>
   <img alt="TypeScript library and MCP server" src="https://img.shields.io/badge/TypeScript%20%C2%B7%20MCP-242424?style=flat-square">
-  <a href="https://github.com/mihirkavi/calcom-availability/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/mihirkavi/calcom-availability/ci.yml?branch=main&style=flat-square&label=CI&color=242424"></a>
+  <a href="https://github.com/mihirkavi/CalcomAvailability/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/mihirkavi/CalcomAvailability/ci.yml?branch=main&style=flat-square&label=CI&color=242424"></a>
   <img alt="Status: v0.1, not yet tested against a live account" src="https://img.shields.io/badge/status-v0.1%20%C2%B7%20unverified%20live-898989?style=flat-square">
 </p>
 
@@ -63,7 +63,7 @@ The trade-off: subscribed calendars refresh on the calendar app's schedule (Appl
 ## Quick start
 
 ```bash
-npm install github:mihirkavi/calcom-availability
+npm install github:mihirkavi/CalcomAvailability
 ```
 
 ```ts
